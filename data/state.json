@@ -1,12 +1,12 @@
 {
   "A": {
     "status": "hopeless",
-    "dday": 5,
-    "date": "2026-12-17"
+    "dday": 4,
+    "date": "2026-12-18"
   },
   "B": {
     "status": "likely",
-    "dday": 22,
-    "date": "2026-12-17"
+    "dday": 21,
+    "date": "2026-12-18"
   }
 }
